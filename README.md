@@ -14,3 +14,7 @@ A brief description of what this project does and who it's for
 java,github,jira software
 
 
+## 🚀 About Me
+I'm a student 
+i am currently pursuing TY.BSC.computer science, 
+At sarhad clg of arts,commerce and science
